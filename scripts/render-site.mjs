@@ -12,7 +12,11 @@ const data = JSON.parse(await readFile(join(root, "data/resources.json"), "utf8"
 const site = JSON.parse(await readFile(join(root, "data/site.json"), "utf8"));
 const checked = data.lastCheckedLabel;
 const siteUrl = String(process.env.SITE_URL || site.siteUrl || "").replace(/\/$/, "");
-const basePath = String(process.env.BASE_PATH || site.basePath || "").replace(/\/$/, "");
+const basePath = String(
+  Object.prototype.hasOwnProperty.call(process.env, "BASE_PATH")
+    ? process.env.BASE_PATH
+    : site.basePath || ""
+).replace(/\/$/, "");
 
 const pages = [];
 

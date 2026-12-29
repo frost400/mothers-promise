@@ -30,6 +30,7 @@ const required = [
   "fonts/fraunces-latin.woff2",
   "fonts/source-sans-3-latin.woff2",
   "data/site.json",
+  "CNAME",
   ".nojekyll",
 ];
 
@@ -69,6 +70,7 @@ for (const file of [
   "faq",
   "welcome-home-project",
   "get-involved",
+  "CNAME",
   ".nojekyll",
 ]) {
   await cp(join(root, file), join(dist, file), { recursive: true });

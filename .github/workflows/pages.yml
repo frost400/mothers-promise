@@ -26,8 +26,8 @@ jobs:
           node-version: 22
       - name: Build site
         env:
-          SITE_URL: https://frost400.github.io/mothers-promise
-          BASE_PATH: /mothers-promise
+          SITE_URL: https://amotherspromiseohio.org
+          BASE_PATH: ""
         run: npm run build
       - name: Disable Jekyll
         run: touch dist/.nojekyll

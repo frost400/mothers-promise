@@ -29,9 +29,9 @@ A link passes only when the final response is HTTP 200. The checker tries a plai
 
 ## Site address
 
-Sitemap, canonical, and Open Graph URLs use `siteUrl` in `data/site.json`. The public address is `https://frost400.github.io/mothers-promise`.
+Sitemap, canonical, and Open Graph URLs use `siteUrl` in `data/site.json`. The public address is `https://amotherspromiseohio.org`.
 
-GitHub Pages serves this project under `/mothers-promise/`. The Pages workflow rebuilds the site with `BASE_PATH=/mothers-promise` so styles, scripts, and page links stay under that path. A local preview is served from the site root, so `basePath` stays empty unless `BASE_PATH` is set for one build.
+GitHub Pages serves this project from the custom domain root. The Pages workflow rebuilds the site with `BASE_PATH` empty and `SITE_URL=https://amotherspromiseohio.org`, and the published artifact includes the `CNAME` file. A local preview is served from the site root, so `basePath` stays empty.
 
 Keep `npm run check-links` for the monthly link check.
 

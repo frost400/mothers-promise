@@ -1,5 +1,5 @@
 {
-  "siteUrl": "https://frost400.github.io/mothers-promise",
+  "siteUrl": "https://amotherspromiseohio.org",
   "basePath": "",
-  "note": "siteUrl is the public GitHub Pages address, with no trailing slash. The GitHub Pages workflow sets BASE_PATH=/mothers-promise so asset and page links work under that project path. Leave basePath empty for a local preview served from the site root."
+  "note": "siteUrl is the public site address, with no trailing slash. The custom domain serves the site from the root, so basePath stays empty. A local preview is also served from the site root."
 }

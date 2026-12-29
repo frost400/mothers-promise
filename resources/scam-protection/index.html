@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js")</script>
   <title>Scam and fraud protection in Mahoning &amp; Trumbull County, OH | A Mother's Promise</title>
   <meta name="description" content="How to spot a scam, report abuse, and protect benefits and identity. Official and well-established scam and fraud protection resources for people with disabilities, seniors, and families in Mahoning and Trumbull Counties, Ohio.">
   <link rel="canonical" href="https://amotherspromiseohio.org/resources/scam-protection/">
@@ -17,7 +18,8 @@
   <meta property="og:image:alt" content="A Mother's Promise, Mahoning and Trumbull Counties, Ohio">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="preload" href="/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/styles.css">
 </head>
@@ -32,7 +34,8 @@
           <span class="brand-tag">helping families make room for someone they love.</span>
         </span>
       </a>
-      <nav aria-label="Main">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main">
         <ul class="nav-list">
           <li><a href="/">Home</a></li>
           <li><a href="/resources/" aria-current="page">Resource Hub</a></li>
@@ -57,7 +60,7 @@
     <div class="wrap">
       <section class="category-card tone-scams" aria-labelledby="cat-scams">
         <div class="category-head">
-          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.2 2.8 7.2 7 8.5 4.2-1.3 7-4.3 7-8.5V6l-7-3Z"/><path d="M12 9v4M12 16h.01"/></svg></span>
+          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.2 2.8 7.2 7 8.5 4.2-1.3 7-4.3 7-8.5V6l-7-3Z"/><path d="M12 9v4M12 16h.01"/></svg></span>
           <div>
             <h2 id="cat-scams"><a href="/resources/scam-protection/">Scam and fraud protection</a></h2>
             <p>How to spot a scam, report abuse, and protect benefits and identity.</p>
@@ -186,5 +189,6 @@
       </nav>
     </div>
   </footer>
+  <script src="/js/site.js" defer></script>
 </body>
 </html>

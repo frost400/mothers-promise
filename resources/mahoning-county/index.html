@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js")</script>
   <title>Mahoning County help for disabilities, seniors, and families, OH | A Mother's Promise</title>
   <meta name="description" content="Help for people with disabilities, seniors, and families in Mahoning County, Ohio, including shelter, addiction recovery, local offices, and statewide help. Links last checked December 29, 2026.">
   <link rel="canonical" href="https://amotherspromiseohio.org/resources/mahoning-county/">
@@ -17,7 +18,8 @@
   <meta property="og:image:alt" content="A Mother's Promise, Mahoning and Trumbull Counties, Ohio">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="preload" href="/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/styles.css">
 </head>
@@ -32,7 +34,8 @@
           <span class="brand-tag">helping families make room for someone they love.</span>
         </span>
       </a>
-      <nav aria-label="Main">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main">
         <ul class="nav-list">
           <li><a href="/">Home</a></li>
           <li><a href="/resources/" aria-current="page">Resource Hub</a></li>
@@ -57,7 +60,7 @@
     <div class="wrap">
       <section class="category-card tone-shelter" aria-labelledby="cat-shelter">
         <div class="category-head">
-          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 5l8 7"/><path d="M6 11v9h12v-9"/><path d="M10 20v-5h4v5"/></svg></span>
+          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 5l8 7"/><path d="M6 11v9h12v-9"/><path d="M10 20v-5h4v5"/></svg></span>
           <div>
             <h2 id="cat-shelter"><a href="/resources/emergency-shelter/">Emergency shelter and homelessness</a></h2>
             <p>A place to stay tonight, coordinated entry, and help for people who are homeless or fleeing violence.</p>
@@ -114,7 +117,7 @@
       </section>
 <section class="category-card tone-addiction" aria-labelledby="cat-addiction">
         <div class="category-head">
-          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16"/><path d="M8 8h8"/><circle cx="12" cy="12" r="8"/></svg></span>
+          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16"/><path d="M8 8h8"/><circle cx="12" cy="12" r="8"/></svg></span>
           <div>
             <h2 id="cat-addiction"><a href="/resources/addiction-recovery/">Addiction treatment and recovery</a></h2>
             <p>Drug and alcohol treatment, recovery meetings, naloxone, and Ohio's CareLine.</p>
@@ -225,7 +228,7 @@
       </section>
 <section class="category-card tone-families" aria-labelledby="cat-families">
         <div class="category-head">
-          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="2.2"/><circle cx="16" cy="8" r="2.2"/><path d="M4.5 19v-2.2A3.3 3.3 0 0 1 7.8 13.5h.4A3.3 3.3 0 0 1 11.5 16.8V19"/><path d="M12.5 19v-2.2A3.3 3.3 0 0 1 15.8 13.5h.4A3.3 3.3 0 0 1 19.5 16.8V19"/></svg></span>
+          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="2.2"/><circle cx="16" cy="8" r="2.2"/><path d="M4.5 19v-2.2A3.3 3.3 0 0 1 7.8 13.5h.4A3.3 3.3 0 0 1 11.5 16.8V19"/><path d="M12.5 19v-2.2A3.3 3.3 0 0 1 15.8 13.5h.4A3.3 3.3 0 0 1 19.5 16.8V19"/></svg></span>
           <div>
             <h2 id="cat-families"><a href="/resources/single-parents-families/">Single parents and families</a></h2>
             <p>Child care, WIC, cash help, child support, Head Start, diapers, and kinship care.</p>
@@ -381,7 +384,7 @@
       </section>
 <section class="category-card tone-crisis" aria-labelledby="cat-crisis">
         <div class="category-head">
-          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 3.5 19h17L12 4Z"/><path d="M12 10v4M12 16.5h.01"/></svg></span>
+          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 3.5 19h17L12 4Z"/><path d="M12 10v4M12 16.5h.01"/></svg></span>
           <div>
             <h2 id="cat-crisis"><a href="/resources/crisis-help/">Displaced and crisis help</a></h2>
             <p>Eviction, fire, and other crisis help, including rent, utilities, and furniture.</p>
@@ -438,7 +441,7 @@
       </section>
 <section class="category-card tone-housing" aria-labelledby="cat-housing">
         <div class="category-head">
-          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 5l8 6.5V20H4v-8.5Z"/><path d="M10 20v-6h4v6"/></svg></span>
+          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 5l8 6.5V20H4v-8.5Z"/><path d="M10 20v-6h4v6"/></svg></span>
           <div>
             <h2 id="cat-housing"><a href="/resources/housing-home-repair/">Housing and home repair</a></h2>
             <p>Help finding a place to live, or keeping a home safe to live in.</p>
@@ -504,7 +507,7 @@
       </section>
 <section class="category-card tone-utilities" aria-labelledby="cat-utilities">
         <div class="category-head">
-          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3"/><path d="M8 7.5c0 3 4 3.5 4 7a4 4 0 1 1-8 0c0-2.4 1.6-3.6 2.4-5.2"/><path d="M16 8.5c1.4 1.6 2.5 3 2.5 5.2A4.5 4.5 0 0 1 14 18"/></svg></span>
+          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3"/><path d="M8 7.5c0 3 4 3.5 4 7a4 4 0 1 1-8 0c0-2.4 1.6-3.6 2.4-5.2"/><path d="M16 8.5c1.4 1.6 2.5 3 2.5 5.2A4.5 4.5 0 0 1 14 18"/></svg></span>
           <div>
             <h2 id="cat-utilities"><a href="/resources/heating-help/">Utility and heating assistance</a></h2>
             <p>Help with heating bills, shutoff notices, and energy costs.</p>
@@ -552,7 +555,7 @@
       </section>
 <section class="category-card tone-benefits" aria-labelledby="cat-benefits">
         <div class="category-head">
-          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M8 10h8M8 14h5"/></svg></span>
+          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M8 10h8M8 14h5"/></svg></span>
           <div>
             <h2 id="cat-benefits"><a href="/resources/medicare-medicaid-benefits/">Medicare, Medicaid, and benefits help</a></h2>
             <p>Health coverage, cash help, and questions about public benefits.</p>
@@ -636,7 +639,7 @@
       </section>
 <section class="category-card tone-food" aria-labelledby="cat-food">
         <div class="category-head">
-          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h14l-1.2 8H6.2L5 11Z"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>
+          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h14l-1.2 8H6.2L5 11Z"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>
           <div>
             <h2 id="cat-food"><a href="/resources/food-help/">Food assistance</a></h2>
             <p>Food pantries, meal programs, and SNAP food benefits.</p>
@@ -693,7 +696,7 @@
       </section>
 <section class="category-card tone-transportation" aria-labelledby="cat-transportation">
         <div class="category-head">
-          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="16" height="10" rx="2"/><path d="M7 16v2M17 16v2M4 12h16"/></svg></span>
+          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="16" height="10" rx="2"/><path d="M7 16v2M17 16v2M4 12h16"/></svg></span>
           <div>
             <h2 id="cat-transportation"><a href="/resources/transportation/">Transportation</a></h2>
             <p>Rides to appointments, shopping, and other places you need to go.</p>
@@ -732,7 +735,7 @@
       </section>
 <section class="category-card tone-disability" aria-labelledby="cat-disability">
         <div class="category-head">
-          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><path d="M8 21v-6l-2-4h8l3 4"/><path d="M10 15h5l2 6"/></svg></span>
+          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><path d="M8 21v-6l-2-4h8l3 4"/><path d="M10 15h5l2 6"/></svg></span>
           <div>
             <h2 id="cat-disability"><a href="/resources/disability-services/">Disability services</a></h2>
             <p>Help for people with physical, sensory, developmental, mental health, brain injury, and autism-related disabilities, and for their families.</p>
@@ -852,7 +855,7 @@
       </section>
 <section class="category-card tone-caregiver" aria-labelledby="cat-caregiver">
         <div class="category-head">
-          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.2-7-9.2C5 8 7 6.2 9.2 6.2c1.4 0 2.4.7 2.8 1.8.4-1.1 1.4-1.8 2.8-1.8C17 6.2 19 8 19 10.8 19 15.8 12 20 12 20Z"/></svg></span>
+          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.2-7-9.2C5 8 7 6.2 9.2 6.2c1.4 0 2.4.7 2.8 1.8.4-1.1 1.4-1.8 2.8-1.8C17 6.2 19 8 19 10.8 19 15.8 12 20 12 20Z"/></svg></span>
           <div>
             <h2 id="cat-caregiver"><a href="/resources/caregiver-support/">Caregiver support</a></h2>
             <p>Help for people caring for an older adult or a family member with a disability.</p>
@@ -945,7 +948,7 @@
       </section>
 <section class="category-card tone-legal" aria-labelledby="cat-legal">
         <div class="category-head">
-          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M7 8h10"/><path d="M7 8 4.5 13h5L7 8Zm10 0-2.5 5h5L17 8Z"/></svg></span>
+          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M7 8h10"/><path d="M7 8 4.5 13h5L7 8Zm10 0-2.5 5h5L17 8Z"/></svg></span>
           <div>
             <h2 id="cat-legal"><a href="/resources/legal-aid/">Legal aid</a></h2>
             <p>Free or low-cost civil legal help and plain-language legal information.</p>
@@ -984,7 +987,7 @@
       </section>
 <section class="category-card tone-scams" aria-labelledby="cat-scams">
         <div class="category-head">
-          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.2 2.8 7.2 7 8.5 4.2-1.3 7-4.3 7-8.5V6l-7-3Z"/><path d="M12 9v4M12 16h.01"/></svg></span>
+          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.2 2.8 7.2 7 8.5 4.2-1.3 7-4.3 7-8.5V6l-7-3Z"/><path d="M12 9v4M12 16h.01"/></svg></span>
           <div>
             <h2 id="cat-scams"><a href="/resources/scam-protection/">Scam and fraud protection</a></h2>
             <p>How to spot a scam, report abuse, and protect benefits and identity.</p>
@@ -1068,7 +1071,7 @@
       </section>
 <section class="category-card tone-mental-health" aria-labelledby="cat-mental-health">
         <div class="category-head">
-          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.2-7-9.2C5 8 7 6.2 9.2 6.2c1.4 0 2.4.7 2.8 1.8.4-1.1 1.4-1.8 2.8-1.8C17 6.2 19 8 19 10.8 19 15.8 12 20 12 20Z"/><path d="M9.5 11.5h5"/></svg></span>
+          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.2-7-9.2C5 8 7 6.2 9.2 6.2c1.4 0 2.4.7 2.8 1.8.4-1.1 1.4-1.8 2.8-1.8C17 6.2 19 8 19 10.8 19 15.8 12 20 12 20Z"/><path d="M9.5 11.5h5"/></svg></span>
           <div>
             <h2 id="cat-mental-health"><a href="/resources/mental-health/">Mental health and recovery</a></h2>
             <p>Crisis lines, county mental health boards, and local mental health care. Addiction treatment is listed separately.</p>
@@ -1107,7 +1110,7 @@
       </section>
 <section class="category-card tone-property-tax" aria-labelledby="cat-property-tax">
         <div class="category-head">
-          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5V20H4v-9.5Z"/><path d="M9 20v-5h6v5"/></svg></span>
+          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5V20H4v-9.5Z"/><path d="M9 20v-5h6v5"/></svg></span>
           <div>
             <h2 id="cat-property-tax"><a href="/resources/property-tax-relief/">Property tax relief</a></h2>
             <p>Homestead tax reduction forms for eligible homeowners.</p>
@@ -1128,7 +1131,7 @@
       </section>
 <section class="category-card tone-veterans" aria-labelledby="cat-veterans">
         <div class="category-head">
-          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 14.2 8.2 20 9l-4.2 3.8L17 19l-5-2.8L7 19l1.2-6.2L4 9l5.8-.8L12 3Z"/></svg></span>
+          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 14.2 8.2 20 9l-4.2 3.8L17 19l-5-2.8L7 19l1.2-6.2L4 9l5.8-.8L12 3Z"/></svg></span>
           <div>
             <h2 id="cat-veterans"><a href="/resources/veterans/">Veterans</a></h2>
             <p>County veterans service offices that help with benefits and claims.</p>
@@ -1149,7 +1152,7 @@
       </section>
 <section class="category-card tone-libraries" aria-labelledby="cat-libraries">
         <div class="category-head">
-          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h6v14H5zM13 5h6v14h-6z"/><path d="M8 8h0M16 8h0"/></svg></span>
+          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h6v14H5zM13 5h6v14h-6z"/><path d="M8 8h0M16 8h0"/></svg></span>
           <div>
             <h2 id="cat-libraries"><a href="/resources/libraries/">Libraries</a></h2>
             <p>Public libraries with books, computers, and local information.</p>
@@ -1170,7 +1173,7 @@
       </section>
 <section class="category-card tone-health" aria-labelledby="cat-health">
         <div class="category-head">
-          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/><rect x="4" y="4" width="16" height="16" rx="3"/></svg></span>
+          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/><rect x="4" y="4" width="16" height="16" rx="3"/></svg></span>
           <div>
             <h2 id="cat-health"><a href="/resources/health-departments/">Health departments</a></h2>
             <p>County public health offices for shots, clinics, and health questions.</p>
@@ -1191,7 +1194,7 @@
       </section>
 <section class="category-card tone-phone" aria-labelledby="cat-phone">
         <div class="category-head">
-          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 4.5h3l1.2 3.2-1.8 1.2a12 12 0 0 0 6.2 6.2l1.2-1.8 3.2 1.2v3A2 2 0 0 1 17.5 19 13.5 13.5 0 0 1 5 6.5a2 2 0 0 1 1.5-2Z"/></svg></span>
+          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 4.5h3l1.2 3.2-1.8 1.2a12 12 0 0 0 6.2 6.2l1.2-1.8 3.2 1.2v3A2 2 0 0 1 17.5 19 13.5 13.5 0 0 1 5 6.5a2 2 0 0 1 1.5-2Z"/></svg></span>
           <div>
             <h2 id="cat-phone"><a href="/resources/phone-internet/">Phone and internet help</a></h2>
             <p>Help lowering the cost of phone service.</p>
@@ -1212,7 +1215,7 @@
       </section>
 <section class="category-card tone-safety" aria-labelledby="cat-safety">
         <div class="category-head">
-          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.2 2.8 7.2 7 8.5 4.2-1.3 7-4.3 7-8.5V6l-7-3Z"/></svg></span>
+          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.2 2.8 7.2 7 8.5 4.2-1.3 7-4.3 7-8.5V6l-7-3Z"/></svg></span>
           <div>
             <h2 id="cat-safety"><a href="/resources/safety/">Safety</a></h2>
             <p>Confidential help for people facing abuse or violence.</p>
@@ -1370,5 +1373,6 @@
       </nav>
     </div>
   </footer>
+  <script src="/js/site.js" defer></script>
 </body>
 </html>

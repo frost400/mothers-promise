@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js")</script>
   <title>A Mother's Promise | Disability, senior, and family help in Mahoning &amp; Trumbull County, OH</title>
   <meta name="description" content="A Mother's Promise plans to help people with disabilities, seniors, and families in Mahoning and Trumbull Counties, Ohio. The Welcome Home Project is in planning, and the site offers a free local resource hub.">
   <link rel="canonical" href="https://amotherspromiseohio.org/">
@@ -17,7 +18,8 @@
   <meta property="og:image:alt" content="A Mother's Promise, Mahoning and Trumbull Counties, Ohio">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="preload" href="/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/styles.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"A Mother's Promise","url":"https://amotherspromiseohio.org/","logo":"https://amotherspromiseohio.org/img/logo.svg","image":"https://amotherspromiseohio.org/og.jpg","description":"A community project in planning in Mahoning and Trumbull Counties, Ohio. It plans to help people with disabilities, seniors, and families. The site offers a free local resource hub.","areaServed":[{"@type":"AdministrativeArea","name":"Mahoning County, OH"},{"@type":"AdministrativeArea","name":"Trumbull County, OH"}]}</script>
@@ -33,7 +35,8 @@
           <span class="brand-tag">helping families make room for someone they love.</span>
         </span>
       </a>
-      <nav aria-label="Main">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main">
         <ul class="nav-list">
           <li><a href="/" aria-current="page">Home</a></li>
           <li><a href="/resources/">Resource Hub</a></li>
@@ -56,17 +59,27 @@
           <p class="tagline">helping families make room for someone they love.</p>
           <p class="lede">This project is for people with disabilities, seniors, and families in Mahoning and Trumbull Counties, Ohio.</p>
           <div class="actions">
-            <a class="button button-primary" href="/resources/">Find local help</a>
+            <a class="button button-primary" href="#help-fast">Find help fast</a>
+            <a class="button button-secondary" href="/resources/">Find local help</a>
             <a class="button button-secondary" href="/welcome-home-project/">The Welcome Home Project</a>
           </div>
+          <ul class="trust-row">
+            <li>Free local directory</li>
+            <li>Links last checked December 29, 2026</li>
+            <li>Early-stage community project</li>
+          </ul>
         </div>
         <figure class="hero-art">
-          <img src="/img/hero-home.svg" alt="A simple drawing of a warm home with a heart in the window" width="520" height="420">
+          <picture>
+            <source srcset="/img/hero-home.avif" type="image/avif">
+            <source srcset="/img/hero-home.webp" type="image/webp">
+            <img src="/img/hero-home.jpg" alt="Watercolor of a welcoming home with a lit window, a porch, and soft green hills" width="1200" height="900" decoding="async">
+          </picture>
         </figure>
       </div>
     </section>
 
-    <section class="section wrap" aria-labelledby="help-fast-title">
+    <section class="section wrap" id="help-fast" aria-labelledby="help-fast-title">
       <h2 id="help-fast-title">Find help fast</h2>
       <p>These buttons open local help pages. They are a directory, not a promise that a program can take you today.</p>
       <div class="help-fast">
@@ -87,17 +100,29 @@
         <p>Resource links on this site were last checked on December 29, 2026.</p>
       </div>
       <div class="story">
-        <h3 id="story-title">Our story</h3>
-        <figure class="story-card">
-          <span class="story-quote" aria-hidden="true">“</span>
-          <blockquote>
-            <p>For most of my childhood, my mom raised us on her own. I watched her run paper routes and work multiple jobs while putting herself through college, all the way to a master's degree. She did all of that while raising us, including my little brother Jeff, who has Down syndrome.</p>
-            <p>Later in life, my mom battled dementia. My brother stepped in to care for her, and we watched this smart, hardworking woman with such a sharp mind slowly slip away, until we lost her and she went home to heaven.</p>
-            <p>Losing her made me stop and realize how blessed we are to have each other. Jeff has all of us. My brother is his primary caregiver, and he will be for the rest of his life. But I kept asking myself: what if there wasn't an "us" for Jeff? Where would that remarkable soul end up?</p>
-            <p>So many families are trying to make room for someone they love, often while stretched thin, grieving or doing it alone the way my mom did. Nobody should have to suffer to take care of their family. A Mother's Promise is named in my mom's honor, and it's here to help make that a little easier.</p>
-          </blockquote>
-          <figcaption>— Caylee Frost, founder</figcaption>
-        </figure>
+        <div class="story-layout">
+          <figure class="story-visual">
+            <picture>
+              <source srcset="/img/story-porch.avif" type="image/avif">
+              <source srcset="/img/story-porch.webp" type="image/webp">
+              <img src="/img/story-porch.jpg" alt="Watercolor of an empty front porch with two chairs, plants, and a warmly lit doorway" width="800" height="1067" loading="lazy" decoding="async">
+            </picture>
+            <figcaption>Watercolor illustration. This is not a photograph of the founder or her family.</figcaption>
+          </figure>
+          <div class="story-copy">
+            <h3 id="story-title">Our story</h3>
+            <p class="story-pull">Nobody should have to suffer to take care of their family.</p>
+            <figure class="story-card">
+              <blockquote>
+                <p>For most of my childhood, my mom raised us on her own. I watched her run paper routes and work multiple jobs while putting herself through college, all the way to a master's degree. She did all of that while raising us, including my little brother Jeff, who has Down syndrome.</p>
+                <p>Later in life, my mom battled dementia. My brother stepped in to care for her, and we watched this smart, hardworking woman with such a sharp mind slowly slip away, until we lost her and she went home to heaven.</p>
+                <p>Losing her made me stop and realize how blessed we are to have each other. Jeff has all of us. My brother is his primary caregiver, and he will be for the rest of his life. But I kept asking myself: what if there wasn't an "us" for Jeff? Where would that remarkable soul end up?</p>
+                <p>So many families are trying to make room for someone they love, often while stretched thin, grieving or doing it alone the way my mom did. Nobody should have to suffer to take care of their family. A Mother's Promise is named in my mom's honor, and it's here to help make that a little easier.</p>
+              </blockquote>
+              <figcaption>— Caylee Frost, founder</figcaption>
+            </figure>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -110,6 +135,14 @@
         <p><a class="button button-primary" href="/welcome-home-project/">Read about the planned project</a></p>
       </div>
     </section>
+
+    <figure class="landscape wrap">
+      <picture>
+        <source srcset="/img/ohio-landscape.avif" type="image/avif">
+        <source srcset="/img/ohio-landscape.webp" type="image/webp">
+        <img src="/img/ohio-landscape.jpg" alt="Watercolor of rolling green hills and a quiet country road" width="1104" height="640" loading="lazy" decoding="async">
+      </picture>
+    </figure>
 
     <section class="section wrap" aria-labelledby="hub-title">
       <h2 id="hub-title">A free resource hub</h2>
@@ -161,5 +194,6 @@
       </nav>
     </div>
   </footer>
+  <script src="/js/site.js" defer></script>
 </body>
 </html>

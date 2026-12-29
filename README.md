@@ -7,6 +7,7 @@ A Mother's Promise is a community project in its early stages. This site does no
 ## Pages
 
 - Home and About, including the founder's Our story text.
+- Design notes from the visual upgrade are in `docs/design-research.md`.
 - The Welcome Home Project, labeled as planned, with requests opening later
 - Resource Hub for people with disabilities, seniors, and families, plus a page for each category, pages for Mahoning County and Trumbull County, and a printable list
 - Plain-language guides and a questions page

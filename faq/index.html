@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js")</script>
   <title>Questions about A Mother's Promise in Mahoning &amp; Trumbull County, OH</title>
   <meta name="description" content="Plain answers about A Mother's Promise, The Welcome Home Project, donations, and the free resource hub for Mahoning and Trumbull Counties, Ohio.">
   <link rel="canonical" href="https://amotherspromiseohio.org/faq/">
@@ -17,7 +18,8 @@
   <meta property="og:image:alt" content="A Mother's Promise, Mahoning and Trumbull Counties, Ohio">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="preload" href="/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/styles.css">
 </head>
@@ -32,7 +34,8 @@
           <span class="brand-tag">helping families make room for someone they love.</span>
         </span>
       </a>
-      <nav aria-label="Main">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main">
         <ul class="nav-list">
           <li><a href="/">Home</a></li>
           <li><a href="/resources/">Resource Hub</a></li>
@@ -131,5 +134,6 @@
       </nav>
     </div>
   </footer>
+  <script src="/js/site.js" defer></script>
 </body>
 </html>

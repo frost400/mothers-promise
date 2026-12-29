@@ -31,7 +31,7 @@ function absUrl(path) {
 function withBasePath(html) {
   if (!basePath) return html;
   return html
-    .replace(/\b(href|src)="\/(?!\/)/g, `$1="${basePath}/`)
+    .replace(/\b(href|src|srcset)="\/(?!\/)/g, `$1="${basePath}/`)
     .replace(/url=\/(?!\/)/g, `url=${basePath}/`);
 }
 
@@ -75,26 +75,26 @@ function card(item) {
 }
 
 const icons = {
-  housing: '<svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 5l8 6.5V20H4v-8.5Z"/><path d="M10 20v-6h4v6"/></svg>',
-  utilities: '<svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3"/><path d="M8 7.5c0 3 4 3.5 4 7a4 4 0 1 1-8 0c0-2.4 1.6-3.6 2.4-5.2"/><path d="M16 8.5c1.4 1.6 2.5 3 2.5 5.2A4.5 4.5 0 0 1 14 18"/></svg>',
-  benefits: '<svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M8 10h8M8 14h5"/></svg>',
-  food: '<svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h14l-1.2 8H6.2L5 11Z"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>',
-  transportation: '<svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="16" height="10" rx="2"/><path d="M7 16v2M17 16v2M4 12h16"/></svg>',
-  disability: '<svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><path d="M8 21v-6l-2-4h8l3 4"/><path d="M10 15h5l2 6"/></svg>',
-  caregiver: '<svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.2-7-9.2C5 8 7 6.2 9.2 6.2c1.4 0 2.4.7 2.8 1.8.4-1.1 1.4-1.8 2.8-1.8C17 6.2 19 8 19 10.8 19 15.8 12 20 12 20Z"/></svg>',
-  legal: '<svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M7 8h10"/><path d="M7 8 4.5 13h5L7 8Zm10 0-2.5 5h5L17 8Z"/></svg>',
-  scams: '<svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.2 2.8 7.2 7 8.5 4.2-1.3 7-4.3 7-8.5V6l-7-3Z"/><path d="M12 9v4M12 16h.01"/></svg>',
-  "mental-health": '<svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.2-7-9.2C5 8 7 6.2 9.2 6.2c1.4 0 2.4.7 2.8 1.8.4-1.1 1.4-1.8 2.8-1.8C17 6.2 19 8 19 10.8 19 15.8 12 20 12 20Z"/><path d="M9.5 11.5h5"/></svg>',
-  "property-tax": '<svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5V20H4v-9.5Z"/><path d="M9 20v-5h6v5"/></svg>',
-  veterans: '<svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 14.2 8.2 20 9l-4.2 3.8L17 19l-5-2.8L7 19l1.2-6.2L4 9l5.8-.8L12 3Z"/></svg>',
-  libraries: '<svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h6v14H5zM13 5h6v14h-6z"/><path d="M8 8h0M16 8h0"/></svg>',
-  health: '<svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/><rect x="4" y="4" width="16" height="16" rx="3"/></svg>',
-  phone: '<svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 4.5h3l1.2 3.2-1.8 1.2a12 12 0 0 0 6.2 6.2l1.2-1.8 3.2 1.2v3A2 2 0 0 1 17.5 19 13.5 13.5 0 0 1 5 6.5a2 2 0 0 1 1.5-2Z"/></svg>',
-  safety: '<svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.2 2.8 7.2 7 8.5 4.2-1.3 7-4.3 7-8.5V6l-7-3Z"/></svg>',
-  shelter: '<svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 5l8 7"/><path d="M6 11v9h12v-9"/><path d="M10 20v-5h4v5"/></svg>',
-  addiction: '<svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16"/><path d="M8 8h8"/><circle cx="12" cy="12" r="8"/></svg>',
-  families: '<svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="2.2"/><circle cx="16" cy="8" r="2.2"/><path d="M4.5 19v-2.2A3.3 3.3 0 0 1 7.8 13.5h.4A3.3 3.3 0 0 1 11.5 16.8V19"/><path d="M12.5 19v-2.2A3.3 3.3 0 0 1 15.8 13.5h.4A3.3 3.3 0 0 1 19.5 16.8V19"/></svg>',
-  crisis: '<svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 3.5 19h17L12 4Z"/><path d="M12 10v4M12 16.5h.01"/></svg>',
+  housing: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 5l8 6.5V20H4v-8.5Z"/><path d="M10 20v-6h4v6"/></svg>',
+  utilities: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3"/><path d="M8 7.5c0 3 4 3.5 4 7a4 4 0 1 1-8 0c0-2.4 1.6-3.6 2.4-5.2"/><path d="M16 8.5c1.4 1.6 2.5 3 2.5 5.2A4.5 4.5 0 0 1 14 18"/></svg>',
+  benefits: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M8 10h8M8 14h5"/></svg>',
+  food: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h14l-1.2 8H6.2L5 11Z"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>',
+  transportation: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="16" height="10" rx="2"/><path d="M7 16v2M17 16v2M4 12h16"/></svg>',
+  disability: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><path d="M8 21v-6l-2-4h8l3 4"/><path d="M10 15h5l2 6"/></svg>',
+  caregiver: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.2-7-9.2C5 8 7 6.2 9.2 6.2c1.4 0 2.4.7 2.8 1.8.4-1.1 1.4-1.8 2.8-1.8C17 6.2 19 8 19 10.8 19 15.8 12 20 12 20Z"/></svg>',
+  legal: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M7 8h10"/><path d="M7 8 4.5 13h5L7 8Zm10 0-2.5 5h5L17 8Z"/></svg>',
+  scams: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.2 2.8 7.2 7 8.5 4.2-1.3 7-4.3 7-8.5V6l-7-3Z"/><path d="M12 9v4M12 16h.01"/></svg>',
+  "mental-health": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.2-7-9.2C5 8 7 6.2 9.2 6.2c1.4 0 2.4.7 2.8 1.8.4-1.1 1.4-1.8 2.8-1.8C17 6.2 19 8 19 10.8 19 15.8 12 20 12 20Z"/><path d="M9.5 11.5h5"/></svg>',
+  "property-tax": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5V20H4v-9.5Z"/><path d="M9 20v-5h6v5"/></svg>',
+  veterans: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 14.2 8.2 20 9l-4.2 3.8L17 19l-5-2.8L7 19l1.2-6.2L4 9l5.8-.8L12 3Z"/></svg>',
+  libraries: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h6v14H5zM13 5h6v14h-6z"/><path d="M8 8h0M16 8h0"/></svg>',
+  health: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/><rect x="4" y="4" width="16" height="16" rx="3"/></svg>',
+  phone: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 4.5h3l1.2 3.2-1.8 1.2a12 12 0 0 0 6.2 6.2l1.2-1.8 3.2 1.2v3A2 2 0 0 1 17.5 19 13.5 13.5 0 0 1 5 6.5a2 2 0 0 1 1.5-2Z"/></svg>',
+  safety: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.2 2.8 7.2 7 8.5 4.2-1.3 7-4.3 7-8.5V6l-7-3Z"/></svg>',
+  shelter: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 5l8 7"/><path d="M6 11v9h12v-9"/><path d="M10 20v-5h4v5"/></svg>',
+  addiction: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16"/><path d="M8 8h8"/><circle cx="12" cy="12" r="8"/></svg>',
+  families: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="2.2"/><circle cx="16" cy="8" r="2.2"/><path d="M4.5 19v-2.2A3.3 3.3 0 0 1 7.8 13.5h.4A3.3 3.3 0 0 1 11.5 16.8V19"/><path d="M12.5 19v-2.2A3.3 3.3 0 0 1 15.8 13.5h.4A3.3 3.3 0 0 1 19.5 16.8V19"/></svg>',
+  crisis: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 3.5 19h17L12 4Z"/><path d="M12 10v4M12 16.5h.01"/></svg>',
 };
 
 function hubListings() {
@@ -128,6 +128,7 @@ function head({ title, description, path, jsonLd }) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js")</script>
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}">
   <link rel="canonical" href="${esc(absUrl(path))}">
@@ -142,7 +143,8 @@ function head({ title, description, path, jsonLd }) {
   <meta property="og:image:alt" content="A Mother's Promise, Mahoning and Trumbull Counties, Ohio">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="preload" href="/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/styles.css">${ld}
 </head>`;
@@ -162,7 +164,8 @@ function header(current) {
           <span class="brand-tag">helping families make room for someone they love.</span>
         </span>
       </a>
-      <nav aria-label="Main">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main">
         <ul class="nav-list">
           ${item("/", "Home", "home")}
           ${item("/resources/", "Resource Hub", "resources")}
@@ -210,8 +213,6 @@ function footer() {
       </nav>
     </div>
   </footer>
-</body>
-</html>
 `;
 }
 
@@ -228,7 +229,10 @@ ${header(current)}
   <main id="main">
 ${main}
   </main>
-${footer()}${script ? `  <script src="${script}" defer></script>\n` : ""}`;
+${footer()}  <script src="/js/site.js" defer></script>
+${script ? `  <script src="${script}" defer></script>\n` : ""}</body>
+</html>
+`;
 }
 
 const orgLd = {
@@ -262,17 +266,27 @@ await writePage(
           <p class="tagline">helping families make room for someone they love.</p>
           <p class="lede">This project is for people with disabilities, seniors, and families in Mahoning and Trumbull Counties, Ohio.</p>
           <div class="actions">
-            <a class="button button-primary" href="/resources/">Find local help</a>
+            <a class="button button-primary" href="#help-fast">Find help fast</a>
+            <a class="button button-secondary" href="/resources/">Find local help</a>
             <a class="button button-secondary" href="/welcome-home-project/">The Welcome Home Project</a>
           </div>
+          <ul class="trust-row">
+            <li>Free local directory</li>
+            <li>Links last checked ${esc(checked)}</li>
+            <li>Early-stage community project</li>
+          </ul>
         </div>
         <figure class="hero-art">
-          <img src="/img/hero-home.svg" alt="A simple drawing of a warm home with a heart in the window" width="520" height="420">
+          <picture>
+            <source srcset="/img/hero-home.avif" type="image/avif">
+            <source srcset="/img/hero-home.webp" type="image/webp">
+            <img src="/img/hero-home.jpg" alt="Watercolor of a welcoming home with a lit window, a porch, and soft green hills" width="1200" height="900" decoding="async">
+          </picture>
         </figure>
       </div>
     </section>
 
-    <section class="section wrap" aria-labelledby="help-fast-title">
+    <section class="section wrap" id="help-fast" aria-labelledby="help-fast-title">
       <h2 id="help-fast-title">Find help fast</h2>
       <p>These buttons open local help pages. They are a directory, not a promise that a program can take you today.</p>
       <div class="help-fast">
@@ -293,17 +307,29 @@ await writePage(
         <p>Resource links on this site were last checked on ${esc(checked)}.</p>
       </div>
       <div class="story">
-        <h3 id="story-title">Our story</h3>
-        <figure class="story-card">
-          <span class="story-quote" aria-hidden="true">“</span>
-          <blockquote>
-            <p>For most of my childhood, my mom raised us on her own. I watched her run paper routes and work multiple jobs while putting herself through college, all the way to a master's degree. She did all of that while raising us, including my little brother Jeff, who has Down syndrome.</p>
-            <p>Later in life, my mom battled dementia. My brother stepped in to care for her, and we watched this smart, hardworking woman with such a sharp mind slowly slip away, until we lost her and she went home to heaven.</p>
-            <p>Losing her made me stop and realize how blessed we are to have each other. Jeff has all of us. My brother is his primary caregiver, and he will be for the rest of his life. But I kept asking myself: what if there wasn't an "us" for Jeff? Where would that remarkable soul end up?</p>
-            <p>So many families are trying to make room for someone they love, often while stretched thin, grieving or doing it alone the way my mom did. Nobody should have to suffer to take care of their family. A Mother's Promise is named in my mom's honor, and it's here to help make that a little easier.</p>
-          </blockquote>
-          <figcaption>— Caylee Frost, founder</figcaption>
-        </figure>
+        <div class="story-layout">
+          <figure class="story-visual">
+            <picture>
+              <source srcset="/img/story-porch.avif" type="image/avif">
+              <source srcset="/img/story-porch.webp" type="image/webp">
+              <img src="/img/story-porch.jpg" alt="Watercolor of an empty front porch with two chairs, plants, and a warmly lit doorway" width="800" height="1067" loading="lazy" decoding="async">
+            </picture>
+            <figcaption>Watercolor illustration. This is not a photograph of the founder or her family.</figcaption>
+          </figure>
+          <div class="story-copy">
+            <h3 id="story-title">Our story</h3>
+            <p class="story-pull">Nobody should have to suffer to take care of their family.</p>
+            <figure class="story-card">
+              <blockquote>
+                <p>For most of my childhood, my mom raised us on her own. I watched her run paper routes and work multiple jobs while putting herself through college, all the way to a master's degree. She did all of that while raising us, including my little brother Jeff, who has Down syndrome.</p>
+                <p>Later in life, my mom battled dementia. My brother stepped in to care for her, and we watched this smart, hardworking woman with such a sharp mind slowly slip away, until we lost her and she went home to heaven.</p>
+                <p>Losing her made me stop and realize how blessed we are to have each other. Jeff has all of us. My brother is his primary caregiver, and he will be for the rest of his life. But I kept asking myself: what if there wasn't an "us" for Jeff? Where would that remarkable soul end up?</p>
+                <p>So many families are trying to make room for someone they love, often while stretched thin, grieving or doing it alone the way my mom did. Nobody should have to suffer to take care of their family. A Mother's Promise is named in my mom's honor, and it's here to help make that a little easier.</p>
+              </blockquote>
+              <figcaption>— Caylee Frost, founder</figcaption>
+            </figure>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -316,6 +342,14 @@ await writePage(
         <p><a class="button button-primary" href="/welcome-home-project/">Read about the planned project</a></p>
       </div>
     </section>
+
+    <figure class="landscape wrap">
+      <picture>
+        <source srcset="/img/ohio-landscape.avif" type="image/avif">
+        <source srcset="/img/ohio-landscape.webp" type="image/webp">
+        <img src="/img/ohio-landscape.jpg" alt="Watercolor of rolling green hills and a quiet country road" width="1104" height="640" loading="lazy" decoding="async">
+      </picture>
+    </figure>
 
     <section class="section wrap" aria-labelledby="hub-title">
       <h2 id="hub-title">A free resource hub</h2>
@@ -395,7 +429,7 @@ ${hubListings()}
         <div class="category-card tone-hotlines">
           <div class="category-head">
             <span class="category-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 4.5h3l1.2 3.2-1.8 1.2a12 12 0 0 0 6.2 6.2l1.2-1.8 3.2 1.2v3A2 2 0 0 1 17.5 19 13.5 13.5 0 0 1 5 6.5a2 2 0 0 1 1.5-2Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 4.5h3l1.2 3.2-1.8 1.2a12 12 0 0 0 6.2 6.2l1.2-1.8 3.2 1.2v3A2 2 0 0 1 17.5 19 13.5 13.5 0 0 1 5 6.5a2 2 0 0 1 1.5-2Z"/></svg>
             </span>
             <div>
               <h2 id="hotline-title">Statewide and national hotlines</h2>

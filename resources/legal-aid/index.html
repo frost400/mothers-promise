@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js")</script>
   <title>Legal aid in Mahoning &amp; Trumbull County, OH | A Mother's Promise</title>
   <meta name="description" content="Free or low-cost civil legal help and plain-language legal information. Official and well-established legal aid resources for people with disabilities, seniors, and families in Mahoning and Trumbull Counties, Ohio.">
   <link rel="canonical" href="https://amotherspromiseohio.org/resources/legal-aid/">
@@ -17,7 +18,8 @@
   <meta property="og:image:alt" content="A Mother's Promise, Mahoning and Trumbull Counties, Ohio">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="preload" href="/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/styles.css">
 </head>
@@ -32,7 +34,8 @@
           <span class="brand-tag">helping families make room for someone they love.</span>
         </span>
       </a>
-      <nav aria-label="Main">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main">
         <ul class="nav-list">
           <li><a href="/">Home</a></li>
           <li><a href="/resources/" aria-current="page">Resource Hub</a></li>
@@ -57,7 +60,7 @@
     <div class="wrap">
       <section class="category-card tone-legal" aria-labelledby="cat-legal">
         <div class="category-head">
-          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#8a3d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M7 8h10"/><path d="M7 8 4.5 13h5L7 8Zm10 0-2.5 5h5L17 8Z"/></svg></span>
+          <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M7 8h10"/><path d="M7 8 4.5 13h5L7 8Zm10 0-2.5 5h5L17 8Z"/></svg></span>
           <div>
             <h2 id="cat-legal"><a href="/resources/legal-aid/">Legal aid</a></h2>
             <p>Free or low-cost civil legal help and plain-language legal information.</p>
@@ -132,5 +135,6 @@
       </nav>
     </div>
   </footer>
+  <script src="/js/site.js" defer></script>
 </body>
 </html>

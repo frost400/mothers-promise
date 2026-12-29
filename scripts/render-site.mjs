@@ -185,8 +185,7 @@ function footer() {
             <span>helping families make room for someone they love.</span>
           </div>
         </div>
-        <p>A Mother's Promise is in planning and is not a registered nonprofit or a 501(c)(3).</p>
-        <p>A Mother's Promise is an Ohio trade name filed on December 29, 2026, with approval pending. It does not accept donations.</p>
+        <p>A Mother's Promise is a community project in its early stages.</p>
         <p>Resource links last checked: ${esc(checked)}. The Resource Hub is an informational directory, not an endorsement. Please confirm details with each provider.</p>
         <p class="spanish-note" lang="es">Esta página está en inglés. Si necesita ayuda para encontrar servicios, llame al 211.</p>
       </div>
@@ -285,7 +284,7 @@ await writePage(
     <section class="section wrap" aria-labelledby="about-title">
       <h2 id="about-title">About A Mother's Promise</h2>
       <div class="card">
-        <p>A Mother's Promise is a community project in Mahoning and Trumbull Counties, Ohio. The name is an Ohio trade name filed on December 29, 2026, with approval pending.</p>
+        <p>A Mother's Promise is a community project in Mahoning and Trumbull Counties, Ohio.</p>
         <p>The founder is Caylee Frost.</p>
         <p>Resource links on this site were last checked on ${esc(checked)}.</p>
       </div>
@@ -317,7 +316,7 @@ await writePage(
 
     <section class="section wrap" aria-labelledby="status-title">
       <h2 id="status-title" class="visually-hidden">Project status</h2>
-      <p class="status-note">A Mother's Promise is in planning and is not a registered nonprofit or a 501(c)(3).</p>
+      <p class="status-note">A Mother's Promise is a community project in its early stages.</p>
     </section>`,
   }),
   "/"
@@ -745,7 +744,7 @@ await writePage(
           <p>While the project is being planned, the <a href="/resources/disability-services/">disability services page</a>, the <a href="/resources/crisis-help/">displaced and crisis help page</a>, and the <a href="/guides/bedroom-furniture-help/">bedroom and furniture guide</a> point to official offices that people can contact now.</p>
         </div>
       </section>
-      <p class="status-note">A Mother's Promise is in planning and is not a registered nonprofit or a 501(c)(3).</p>
+      <p class="status-note">A Mother's Promise is a community project in its early stages.</p>
     </div>`,
   }),
   "/welcome-home-project/"
@@ -757,8 +756,8 @@ const faqs = [
     "A Mother's Promise is a community project in Mahoning and Trumbull Counties, Ohio. The tagline is “helping families make room for someone they love.”",
   ],
   [
-    "Is A Mother's Promise a nonprofit or a 501(c)(3)?",
-    "No. A Mother's Promise is in planning. It is an Ohio trade name filed on December 29, 2026, with approval pending. It is not a registered nonprofit and not a 501(c)(3).",
+    "Is A Mother's Promise a charity?",
+    "It's a community project in its early stages and isn't accepting donations right now.",
   ],
   [
     "Can I donate?",

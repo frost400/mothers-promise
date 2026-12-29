@@ -1,8 +1,8 @@
 # A Mother's Promise
 
-A warm, mobile-first website for **A Mother's Promise**, a community project in planning in Mahoning and Trumbull Counties, Ohio.
+A warm, mobile-first website for **A Mother's Promise**, a community project in its early stages in Mahoning and Trumbull Counties, Ohio.
 
-The project is an Ohio trade name filed on December 29, 2026, with approval pending. It is not a registered nonprofit and not a 501(c)(3). This site does not claim tax-deductible donations, nonprofit status, partners, or programs that already exist.
+A Mother's Promise is a community project in its early stages. This site does not claim that gifts are tax-deductible, and it does not claim partners or programs that already exist.
 
 ## Pages
 

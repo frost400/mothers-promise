@@ -467,7 +467,9 @@ a:hover {
 .resource,
 .category-card {
   content-visibility: auto;
-  contain-intrinsic-size: auto 22rem;
+  contain-intrinsic-size: auto none auto 22rem;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .card h2,
@@ -490,10 +492,18 @@ a:hover {
   margin: 0;
 }
 
-.story-visual figcaption {
-  margin-top: 0.55rem;
-  color: var(--muted);
-  font-size: 1.02rem;
+.help-page .step-list,
+.related-links {
+  padding-left: 1.2rem;
+}
+
+.help-page .step-list li,
+.related-links li {
+  margin: 0.45rem 0;
+}
+
+.related-links a {
+  font-weight: 700;
 }
 
 .story-copy h2,
@@ -655,6 +665,7 @@ select {
   padding: 0;
   margin: 0;
   list-style: none;
+  min-width: 0;
 }
 
 .resource {

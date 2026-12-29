@@ -74,7 +74,7 @@
       <p><span class="county-pill">${escapeHtml(countyLabel(item.counties))}</span></p>
       <div class="resource-actions">
         ${phone}
-        <a class="visit-button" href="${escapeHtml(item.url)}">Visit website</a>
+        <a class="visit-button" href="${escapeHtml(item.url)}">Visit Website</a>
       </div>
       <p class="url-text">${escapeHtml(item.url)}</p>
     </li>`;

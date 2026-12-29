@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://frost400.github.io/mothers-promise/sitemap.xml

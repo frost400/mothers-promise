@@ -1,0 +1,11 @@
+{
+  "name": "a-mothers-promise",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Warm, accessible website for A Mother's Promise, a community project in planning in Mahoning and Trumbull Counties, Ohio.",
+  "scripts": {
+    "start": "python3 -m http.server 4173 --bind 127.0.0.1",
+    "build": "node scripts/render-site.mjs && node scripts/build.mjs",
+    "check-links": "node scripts/check-links.mjs"
+  }
+}
